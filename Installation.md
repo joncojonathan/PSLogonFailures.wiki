@@ -158,7 +158,7 @@ Set-ExecutionPolicy remotesigned
 ~~~
 
 ## Create a scheduled task
-This script works best when automatically run every 10 minutes although you will need to adjust the frequency to suit your environment. Instructions on how to do this have been adapted from [Techhead](http://www.techhead.co.uk/using-task-scheduler-to-run-a-powershell-script) - the Techhead version has pictures.
+This script works best when automatically run every 10 minutes although you will need to adjust the frequency to suit your environment. Instructions on how to do this were originally adapted from Techhead, although that site no longer exists.
 
 1. Open the _Task Scheduler_ (Start > Administrative Tools > Task Scheduler).
 2. From the right hand pane click _Create Task_.
